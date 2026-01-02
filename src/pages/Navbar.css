@@ -1,0 +1,12 @@
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    background-color: rgb(42, 167, 209);
+    
+}
+.navbar li{
+    list-style: none;
+}
+.navbar li:hover{
+    color: rgb(227, 22, 22);
+}
