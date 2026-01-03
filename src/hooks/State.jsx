@@ -1,8 +1,11 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 
 const State = () => {
     const[count,setCount]=useState(0)
     const[like,setLike]=useState(0)
+    useEffect(()=>{
+    console.log("form useEffect");
+},[count])
   return (
     <div>
         <h1>UseState</h1>
